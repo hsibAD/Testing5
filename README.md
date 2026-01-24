@@ -20,7 +20,7 @@ The tests include login, add-to-cart, and checkout scenarios, with logging, scre
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repo-link>
+git clone https://github.com/hsibAD/Testing5
 cd SauceDemoTest
 ```
 
