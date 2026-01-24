@@ -1,0 +1,60 @@
+2026-01-17 04:54:38 INFO  LoginTest:53 - Starting validLoginTest
+2026-01-17 04:54:39 INFO  LoginTest:64 - Login successful, navigated to inventory page
+2026-01-17 04:54:39 INFO  LoginTest:77 - Starting addToCartTest
+2026-01-17 04:54:40 INFO  LoginTest:83 - Item added to cart successfully
+2026-01-17 04:54:40 INFO  LoginTest:96 - Starting checkoutTest
+2026-01-17 04:54:40 INFO  LoginTest:113 - Checkout completed successfully
+2026-01-21 18:12:46 INFO  LoginTest:53 - Starting validLoginTest
+2026-01-21 18:12:49 INFO  LoginTest:64 - Login successful, navigated to inventory page
+2026-01-21 18:12:49 INFO  LoginTest:77 - Starting addToCartTest
+2026-01-21 18:12:49 INFO  LoginTest:83 - Item added to cart successfully
+2026-01-21 18:12:49 INFO  LoginTest:96 - Starting checkoutTest
+2026-01-21 18:12:54 ERROR LoginTest:121 - Checkout test encountered an error: Error communicating with the remote browser. It may have died.
+Build info: version: '4.14.0', revision: 'e5a96349ce'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ce07cdcaed894a6eced74f724f561b1d, findElement [using, value]]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.60, chrome: {chromedriverVersion: 144.0.7559.96 (d7b80622cfab..., userDataDir: C:\Users\abish\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58043}, goog:processID: 28448, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58043/devtoo..., se:cdpVersion: 144.0.7559.60, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ce07cdcaed894a6eced74f724f561b1d
+2026-01-21 18:14:40 INFO  LoginTest:53 - Starting validLoginTest
+2026-01-21 18:14:43 INFO  LoginTest:64 - Login successful, navigated to inventory page
+2026-01-21 18:14:43 INFO  LoginTest:77 - Starting addToCartTest
+2026-01-21 18:14:43 INFO  LoginTest:83 - Item added to cart successfully
+2026-01-21 18:14:43 INFO  LoginTest:96 - Starting checkoutTest
+2026-01-21 18:14:44 INFO  LoginTest:113 - Checkout completed successfully
+2026-01-22 21:45:57 INFO  LoginTest:53 - Starting validLoginTest
+2026-01-22 21:45:59 INFO  LoginTest:64 - Login successful, navigated to inventory page
+2026-01-22 21:45:59 INFO  LoginTest:77 - Starting addToCartTest
+2026-01-22 21:45:59 INFO  LoginTest:83 - Item added to cart successfully
+2026-01-22 21:45:59 INFO  LoginTest:96 - Starting checkoutTest
+2026-01-22 21:46:00 INFO  LoginTest:113 - Checkout completed successfully
+2026-01-22 21:53:44 INFO  LoginTest:55 - Starting validLoginTest
+2026-01-22 21:53:46 INFO  LoginTest:66 - Login successful, navigated to inventory page
+2026-01-22 21:53:46 INFO  LoginTest:82 - Starting addToCartTest
+2026-01-22 21:53:46 INFO  LoginTest:88 - Item added to cart successfully
+2026-01-22 21:53:46 INFO  LoginTest:104 - Starting checkoutTest
+2026-01-22 21:53:47 INFO  LoginTest:121 - Checkout completed successfully
+2026-01-22 21:56:37 INFO  LoginTest:56 - Starting validLoginTest
+2026-01-22 21:56:39 INFO  LoginTest:67 - Login successful, navigated to inventory page
+2026-01-22 21:56:39 INFO  LoginTest:84 - Starting addToCartTest
+2026-01-22 21:56:39 INFO  LoginTest:90 - Item added to cart successfully
+2026-01-22 21:56:39 INFO  LoginTest:107 - Starting checkoutTest
+2026-01-22 21:56:40 INFO  LoginTest:124 - Checkout completed successfully
+2026-01-22 21:58:50 INFO  LoginTest:53 - Starting validLoginTest
+2026-01-22 21:58:51 INFO  LoginTest:64 - Login successful, navigated to inventory page
+2026-01-22 21:58:51 INFO  LoginTest:77 - Starting addToCartTest
+2026-01-22 21:58:52 INFO  LoginTest:83 - Item added to cart successfully
+2026-01-22 21:58:52 INFO  LoginTest:96 - Starting checkoutTest
+2026-01-22 21:58:52 INFO  LoginTest:113 - Checkout completed successfully
+2026-01-24 08:13:41 INFO  LoginTest:61 - Starting validLoginTest
+2026-01-24 08:13:44 INFO  LoginTest:77 - Login successful, navigated to inventory page
+2026-01-24 08:13:44 INFO  LoginTest:94 - Starting addToCartTest
+2026-01-24 08:13:44 INFO  LoginTest:102 - Item added to cart successfully
+2026-01-24 08:13:44 INFO  LoginTest:119 - Starting checkoutTest
+2026-01-24 08:13:45 INFO  LoginTest:144 - Checkout completed successfully
+2026-01-24 08:42:34 INFO  LoginTest:61 - Starting validLoginTest
+2026-01-24 08:42:36 INFO  LoginTest:77 - Login successful, navigated to inventory page
+2026-01-24 08:42:36 INFO  LoginTest:94 - Starting addToCartTest
+2026-01-24 08:42:36 INFO  LoginTest:102 - Item added to cart successfully
+2026-01-24 08:42:36 INFO  LoginTest:119 - Starting checkoutTest
+2026-01-24 08:42:37 INFO  LoginTest:144 - Checkout completed successfully

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-24T08:42:31 QYZT" name="SauceDemo Suite" finished-at="2026-01-24T08:42:38 QYZT" duration-ms="7651">
+    <groups>
+    </groups>
+    <test started-at="2026-01-24T08:42:31 QYZT" name="SauceDemo Tests" finished-at="2026-01-24T08:42:38 QYZT" duration-ms="7651">
+      <class name="tests.LoginTest">
+        <test-method is-config="true" signature="beforeClass()[pri:0, instance:tests.LoginTest@460ebd80]" started-at="2026-01-24T08:42:31 QYZT" name="beforeClass" finished-at="2026-01-24T08:42:34 QYZT" duration-ms="3388" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClass -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:tests.LoginTest@460ebd80]" started-at="2026-01-24T08:42:34 QYZT" name="beforeMethod" finished-at="2026-01-24T08:42:34 QYZT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="validLoginTest()[pri:1, instance:tests.LoginTest@460ebd80]" started-at="2026-01-24T08:42:34 QYZT" name="validLoginTest" finished-at="2026-01-24T08:42:36 QYZT" duration-ms="1880" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLoginTest -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:tests.LoginTest@460ebd80]" started-at="2026-01-24T08:42:36 QYZT" name="beforeMethod" finished-at="2026-01-24T08:42:36 QYZT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="addToCartTest()[pri:2, instance:tests.LoginTest@460ebd80]" started-at="2026-01-24T08:42:36 QYZT" name="addToCartTest" finished-at="2026-01-24T08:42:36 QYZT" duration-ms="458" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addToCartTest -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:tests.LoginTest@460ebd80]" started-at="2026-01-24T08:42:36 QYZT" name="beforeMethod" finished-at="2026-01-24T08:42:36 QYZT" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="checkoutTest()[pri:3, instance:tests.LoginTest@460ebd80]" started-at="2026-01-24T08:42:36 QYZT" name="checkoutTest" finished-at="2026-01-24T08:42:37 QYZT" duration-ms="877" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkoutTest -->
+        <test-method is-config="true" signature="afterClass()[pri:0, instance:tests.LoginTest@460ebd80]" started-at="2026-01-24T08:42:37 QYZT" name="afterClass" finished-at="2026-01-24T08:42:38 QYZT" duration-ms="967" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClass -->
+      </class> <!-- tests.LoginTest -->
+    </test> <!-- SauceDemo Tests -->
+  </suite> <!-- SauceDemo Suite -->
+</testng-results>

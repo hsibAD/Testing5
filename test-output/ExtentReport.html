@@ -1,0 +1,446 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>SauceDemo Test Report</title>
+<link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@d6562a79075e061305ccfdb82f01e5e195e2d307/spark/css/spark-style.css" rel="stylesheet" />
+<link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@7cc78ce/spark/js/jsontree.js"></script>
+<style type="text/css"></style></head><body class="spa -report standard">
+  <div class="app">
+    <div class="layout">
+<div class="header navbar">
+<div class="vheader">
+<div class="nav-logo">
+<a href="#">
+<div class="logo" style="background-image: url('https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png')"></div>
+</a>
+</div>
+<ul class="nav-left">
+<li class="search-box">
+<a class="search-toggle" href="#">
+<i class="search-icon fa fa-search"></i>
+<i class="search-icon-close fa fa-close"></i>
+</a>
+</li>
+<li class="search-input"><input id="search-tests" class="form-control" type="text" placeholder="Search..."></li>
+</ul>
+<ul class="nav-right">
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Automation Test Results</span></a>
+</li>
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">џэт. 24, 2026 08:42:34 AM</span></a>
+</li>
+</ul>
+</div>
+</div><div class="side-nav">
+<div class="side-nav-inner">
+<ul class="side-nav-menu">
+<li class="nav-item dropdown" onclick="toggleView('test-view')">
+<a id="nav-test" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-list"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+<a id="nav-dashboard" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bar-chart"></i></span>
+</a>
+</li>
+</ul>
+</div>
+</div>      <div class="vcontainer">
+        <div class="main-content">
+<div class="test-wrapper row view test-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+<ul class="tools pull-left">
+<li><a href="#"><span class="font-size-14">Tests</span></a></li>
+</ul>
+<ul class="tools text-right">
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
+<ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success"></span></a>
+<div class="dropdown-divider"></div>
+<a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+</ul>
+</li>
+</ul>
+</div>    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item"  status="pass" test-id="1"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">validLoginTest</p>
+            <p class="text-sm">
+              <span>08:42:34</span> / <span>00:00:01:875</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">validLoginTest</h5>
+<span class='badge badge-success'>01.24.2026 08:42:34</span>
+<span class='badge badge-danger'>01.24.2026 08:42:36</span>
+<span class='badge badge-default'>00:00:01:875</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>08:42:36</td>
+        <td>
+          Login successful, navigated to inventory page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>08:42:36</td>
+        <td>
+          <details><summary style='cursor:pointer;font-weight:bold;'>View Logs</summary><pre>INFO: Starting validLoginTest
+INFO: Opened saucedemo homepage
+INFO: Entered username
+INFO: Entered password
+INFO: Clicked login button
+INFO: Login successful, navigated to inventory page
+</pre></details>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="2"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">addToCartTest</p>
+            <p class="text-sm">
+              <span>08:42:36</span> / <span>00:00:00:458</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">addToCartTest</h5>
+<span class='badge badge-success'>01.24.2026 08:42:36</span>
+<span class='badge badge-danger'>01.24.2026 08:42:36</span>
+<span class='badge badge-default'>00:00:00:458</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=2</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>08:42:36</td>
+        <td>
+          Item added to cart successfully
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>08:42:36</td>
+        <td>
+          <details><summary style='cursor:pointer;font-weight:bold;'>View Logs</summary><pre>INFO: Starting addToCartTest
+INFO: Clicked add to cart for backpack
+INFO: Item added to cart successfully
+</pre></details>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="3"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">checkoutTest</p>
+            <p class="text-sm">
+              <span>08:42:36</span> / <span>00:00:00:875</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">checkoutTest</h5>
+<span class='badge badge-success'>01.24.2026 08:42:36</span>
+<span class='badge badge-danger'>01.24.2026 08:42:37</span>
+<span class='badge badge-default'>00:00:00:875</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=3</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>08:42:37</td>
+        <td>
+          Checkout completed successfully
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>08:42:37</td>
+        <td>
+          <details><summary style='cursor:pointer;font-weight:bold;'>View Logs</summary><pre>INFO: Starting checkoutTest
+INFO: Opened cart page
+INFO: Clicked checkout
+INFO: Entered first name
+INFO: Entered last name
+INFO: Entered postal code
+INFO: Clicked continue
+INFO: Clicked finish
+INFO: Checkout completed successfully
+</pre></details>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+<div class="test-content scrollable">
+<div class="test-content-tools">
+<ul><li><a class="back-to-test" href="#"><i class="fa fa-arrow-left"></i></a></li></ul>
+</div>
+<div class="test-content-detail"><div class="detail-body"></div></div>
+</div></div>
+<div class="container-fluid p-4 view dashboard-view">
+<div class="row">
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Started</p>
+<h3>џэт. 24, 2026 08:42:34 AM</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Ended</p>
+<h3>џэт. 24, 2026 08:42:38 AM</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-pass">Tests Passed</p>
+<h3>3</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-fail">Tests Failed</p>
+<h3>0</h3>
+</div></div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Tests</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='parent-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='100%'>
+<b>3</b> tests passed
+</small>
+</div>
+<div>
+<small data-tooltip='0%'><b>0</b> tests failed,
+<b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Log events</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='events-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='50%'><b>3</b> events passed</small></div>
+<div>
+<small data-tooltip='0%'><b>0</b> events failed,
+<b data-tooltip='%'>3</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row"><div class="col-md-12">
+<div class="card"><div class="card-header"><p>Timeline</p></div>
+<div class="card-body pt-0"><div>
+<canvas id="timeline" height="120"></canvas>
+</div></div>
+</div>
+</div></div>
+<script>
+var timeline = {
+"validLoginTest":1.875,"addToCartTest":0.458,"checkoutTest":0.875
+};
+</script>
+<div class="row">
+<div class="col-lg-6 col-md-12 sysenv-container">
+<div class="card">
+<div class="card-header"><p>System/Environment</p></div>
+<div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+<thead><tr class="bg-gray"><th>Name</th><th>Value</th></tr></thead>
+<tbody>
+<tr>
+<td>Tester</td>
+<td>Diana Abish</td>
+</tr>
+<tr>
+<td>Browser</td>
+<td>Chrome</td>
+</tr>
+<tr>
+<td>Log4j Logs</td>
+<td><pre>2026-01-17 04:54:38 INFO LoginTest:53 - Starting validLoginTest
+2026-01-17 04:54:39 INFO LoginTest:64 - Login successful, navigated to inventory page
+2026-01-17 04:54:39 INFO LoginTest:77 - Starting addToCartTest
+2026-01-17 04:54:40 INFO LoginTest:83 - Item added to cart successfully
+2026-01-17 04:54:40 INFO LoginTest:96 - Starting checkoutTest
+2026-01-17 04:54:40 INFO LoginTest:113 - Checkout completed successfully
+2026-01-21 18:12:46 INFO LoginTest:53 - Starting validLoginTest
+2026-01-21 18:12:49 INFO LoginTest:64 - Login successful, navigated to inventory page
+2026-01-21 18:12:49 INFO LoginTest:77 - Starting addToCartTest
+2026-01-21 18:12:49 INFO LoginTest:83 - Item added to cart successfully
+2026-01-21 18:12:49 INFO LoginTest:96 - Starting checkoutTest
+2026-01-21 18:12:54 ERROR LoginTest:121 - Checkout test encountered an error: Error communicating with the remote browser. It may have died.
+Build info: version: '4.14.0', revision: 'e5a96349ce'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ce07cdcaed894a6eced74f724f561b1d, findElement [using, value]]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.60, chrome: {chromedriverVersion: 144.0.7559.96 (d7b80622cfab..., userDataDir: C:\Users\abish\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58043}, goog:processID: 28448, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58043/devtoo..., se:cdpVersion: 144.0.7559.60, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ce07cdcaed894a6eced74f724f561b1d
+2026-01-21 18:14:40 INFO LoginTest:53 - Starting validLoginTest
+2026-01-21 18:14:43 INFO LoginTest:64 - Login successful, navigated to inventory page
+2026-01-21 18:14:43 INFO LoginTest:77 - Starting addToCartTest
+2026-01-21 18:14:43 INFO LoginTest:83 - Item added to cart successfully
+2026-01-21 18:14:43 INFO LoginTest:96 - Starting checkoutTest
+2026-01-21 18:14:44 INFO LoginTest:113 - Checkout completed successfully
+2026-01-22 21:45:57 INFO LoginTest:53 - Starting validLoginTest
+2026-01-22 21:45:59 INFO LoginTest:64 - Login successful, navigated to inventory page
+2026-01-22 21:45:59 INFO LoginTest:77 - Starting addToCartTest
+2026-01-22 21:45:59 INFO LoginTest:83 - Item added to cart successfully
+2026-01-22 21:45:59 INFO LoginTest:96 - Starting checkoutTest
+2026-01-22 21:46:00 INFO LoginTest:113 - Checkout completed successfully
+2026-01-22 21:53:44 INFO LoginTest:55 - Starting validLoginTest
+2026-01-22 21:53:46 INFO LoginTest:66 - Login successful, navigated to inventory page
+2026-01-22 21:53:46 INFO LoginTest:82 - Starting addToCartTest
+2026-01-22 21:53:46 INFO LoginTest:88 - Item added to cart successfully
+2026-01-22 21:53:46 INFO LoginTest:104 - Starting checkoutTest
+2026-01-22 21:53:47 INFO LoginTest:121 - Checkout completed successfully
+2026-01-22 21:56:37 INFO LoginTest:56 - Starting validLoginTest
+2026-01-22 21:56:39 INFO LoginTest:67 - Login successful, navigated to inventory page
+2026-01-22 21:56:39 INFO LoginTest:84 - Starting addToCartTest
+2026-01-22 21:56:39 INFO LoginTest:90 - Item added to cart successfully
+2026-01-22 21:56:39 INFO LoginTest:107 - Starting checkoutTest
+2026-01-22 21:56:40 INFO LoginTest:124 - Checkout completed successfully
+2026-01-22 21:58:50 INFO LoginTest:53 - Starting validLoginTest
+2026-01-22 21:58:51 INFO LoginTest:64 - Login successful, navigated to inventory page
+2026-01-22 21:58:51 INFO LoginTest:77 - Starting addToCartTest
+2026-01-22 21:58:52 INFO LoginTest:83 - Item added to cart successfully
+2026-01-22 21:58:52 INFO LoginTest:96 - Starting checkoutTest
+2026-01-22 21:58:52 INFO LoginTest:113 - Checkout completed successfully
+2026-01-24 08:13:41 INFO LoginTest:61 - Starting validLoginTest
+2026-01-24 08:13:44 INFO LoginTest:77 - Login successful, navigated to inventory page
+2026-01-24 08:13:44 INFO LoginTest:94 - Starting addToCartTest
+2026-01-24 08:13:44 INFO LoginTest:102 - Item added to cart successfully
+2026-01-24 08:13:44 INFO LoginTest:119 - Starting checkoutTest
+2026-01-24 08:13:45 INFO LoginTest:144 - Checkout completed successfully
+2026-01-24 08:42:34 INFO LoginTest:61 - Starting validLoginTest
+2026-01-24 08:42:36 INFO LoginTest:77 - Login successful, navigated to inventory page
+2026-01-24 08:42:36 INFO LoginTest:94 - Starting addToCartTest
+2026-01-24 08:42:36 INFO LoginTest:102 - Item added to cart successfully
+2026-01-24 08:42:36 INFO LoginTest:119 - Starting checkoutTest
+2026-01-24 08:42:37 INFO LoginTest:144 - Checkout completed successfully
+</pre></td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+</div>
+</div>
+<script>
+var statusGroup = {
+parentCount: 5,
+passParent: 3,
+failParent: 0,
+warningParent: 0,
+skipParent: 0,
+childCount: 5,
+passChild: 0,
+failChild: 0,
+warningChild: 0,
+skipChild: 0,
+infoChild: 0,
+grandChildCount: 5,
+passGrandChild: 0,
+failGrandChild: 0,
+warningGrandChild: 0,
+skipGrandChild: 0,
+infoGrandChild: 0,
+eventsCount: 5,
+passEvents: 3,
+failEvents: 0,
+warningEvents: 0,
+skipEvents: 0,
+infoEvents: 3
+};
+</script>        </div>
+      </div>
+    </div>
+  </div>
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@d6562a79075e061305ccfdb82f01e5e195e2d307/spark/js/spark-script.js"></script>
+<script type="text/javascript"></script></body>
+</html>
